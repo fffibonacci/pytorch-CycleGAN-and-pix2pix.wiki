@@ -4,3 +4,9 @@ Welcome to the pytorch-CycleGAN-and-pix2pix wiki!
 Output dir:/media/exfat/snapshots
 
 cityscapes datasets:https://www.cityscapes-dataset.com/
+
+bashrc append for conda2
+
+export PATH="/home/zack/anaconda2/bin:$PATH"
+
+. /home/zack/anaconda2/etc/profile.d/conda.sh
