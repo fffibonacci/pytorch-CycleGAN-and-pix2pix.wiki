@@ -1,6 +1,6 @@
-model: pix2pix 
-datasets: original cityscapes
-results:
+**model**: pix2pix   
+**datasets**: original cityscapes  
+**results**:  
 
 Mean pixel accuracy: 0.692916  
 Mean class accuracy: 0.225685  
