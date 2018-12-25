@@ -10,3 +10,7 @@ bashrc append for conda2
 export PATH="/home/zack/anaconda2/bin:$PATH"
 
 . /home/zack/anaconda2/etc/profile.d/conda.sh
+
+photo->lable eval:
+
+https://github.com/mcordts/cityscapesScripts
