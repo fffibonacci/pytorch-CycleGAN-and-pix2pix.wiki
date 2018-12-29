@@ -14,3 +14,5 @@ export PATH="/home/zack/anaconda2/bin:$PATH"
 photo->lable eval:
 
 https://github.com/mcordts/cityscapesScripts
+
+OCNet eval code: https://github.com/PkuRainBow/OCNet
