@@ -23,6 +23,6 @@ Tensorboard on pytorch: https://github.com/lanpa/tensorboardX
 
 Eval 2Dis-self: model dir:/media/Hitachi/Self-inverse-Networks-PyTorch/checkpoints/cityscapes_pix2pix_Self_allLrelu400epoch2Dis_v4
 
-branch name:/Self-inverse-allLrelu-2Dis
+branch name:/Self-inverse-allLrelu-2Dis, eval epoch<= 240
 
 
