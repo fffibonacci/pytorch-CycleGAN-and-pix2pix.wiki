@@ -1,6 +1,6 @@
 #test_pix2pix.sh
 
-**--dataroot ~/Github/ ** \ 
+** --dataroot ~/Github/ ** \ 
 #default: find file named "test", link /home/yifan/Github/test  to yours
 --loadSize 256 \
 --name $NAME \
