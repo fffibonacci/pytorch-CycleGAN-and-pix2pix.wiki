@@ -1,5 +1,7 @@
 #test_pix2pix.sh
-**--dataroot ~/Github/ **\ #default: find file named "test", link /home/yifan/Github/test  to yours
+
+**--dataroot ~/Github/ ** \ 
+#default: find file named "test", link /home/yifan/Github/test  to yours
 --loadSize 256 \
 --name $NAME \
 --model pix2pix \
