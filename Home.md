@@ -26,3 +26,12 @@ Eval 2Dis-self: model dir:/media/Hitachi/Self-inverse-Networks-PyTorch/checkpoin
 branch name:/Self-inverse-allLrelu-2Dis, eval epoch<= 240
 
 
+**RESIZED RESULTS**
+
+dir=/home/yifan/resize_results/*_resize_color.jpg
+
+label_dir = /home/Github/gtFine_all/*_gtFine_color.png
+
+photo_dir = /home/Github/leftImg8bit_all/*_leftImg8bit.png
+
+
