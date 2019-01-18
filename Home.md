@@ -34,4 +34,13 @@ label_dir = /home/Github/gtFine_all/*_gtFine_color.png
 
 photo_dir = /home/Github/leftImg8bit_all/*_leftImg8bit.png
 
+**L1loss**
+
+results and outputs are in dir=/home/yifan/right_results/
+
++ AtoB/maps_pix2pix_Self/L1lossAndImg_195.csv
+
+or
+
++ AtoB/facades_pix2pix_Self_no_dropout/L1lossAndImg_test.csv
 
