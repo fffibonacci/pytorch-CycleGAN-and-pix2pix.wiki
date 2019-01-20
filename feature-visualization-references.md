@@ -12,6 +12,7 @@ checkpoints: use *_vis
 image 1-4 are 
 munster_000009_000019 
 frankfurt_000000_001751 
+
 frankfurt_000001_013016 
 frankfurt_000001_030310 respectively
 
