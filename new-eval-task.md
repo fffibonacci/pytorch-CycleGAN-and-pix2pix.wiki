@@ -1,0 +1,4 @@
+cityscapes_pix2pix_masterAtoB_ngf32_ndf64_400epoch
+cityscapes_pix2pix_masterBtoA_ngf32_ndf64_400epoch
+test in master branch with 
+--ngf 32
